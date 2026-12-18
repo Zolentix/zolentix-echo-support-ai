@@ -67,7 +67,7 @@ function ArticleModal({
   }
 
   return (
-    <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
+    <div className="fixed inset-0 bg-black/30 z-50 flex items-center justify-center p-4">
       <div className="echo-card w-full max-w-2xl max-h-[90vh] flex flex-col">
         <div className="flex items-center justify-between px-5 py-4 border-b border-echo-border">
           <h2 className="font-display font-semibold text-echo-text">

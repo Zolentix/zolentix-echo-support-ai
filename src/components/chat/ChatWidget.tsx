@@ -160,7 +160,7 @@ export function ChatWidget() {
       <div className="fixed bottom-6 right-6 z-50 animate-fade-in">
         <button
           onClick={() => setMinimized(false)}
-          className="echo-card shadow-2xl shadow-black/40 flex items-center gap-3 px-4 py-3 hover:bg-echo-surface-hover transition-colors cursor-pointer"
+          className="echo-card shadow-2xl shadow-black/10 flex items-center gap-3 px-4 py-3 hover:bg-echo-surface-hover transition-colors cursor-pointer"
         >
           <div className="w-8 h-8 rounded-full echo-gradient flex items-center justify-center">
             <MessageSquare className="w-4 h-4 text-white" />
@@ -185,7 +185,7 @@ export function ChatWidget() {
 
   return (
     <div className="fixed bottom-6 right-6 z-50 animate-slide-up">
-      <div className="w-[380px] max-h-[600px] echo-card shadow-2xl shadow-black/50 flex flex-col overflow-hidden">
+      <div className="w-[380px] max-h-[600px] echo-card shadow-2xl shadow-black/10 flex flex-col overflow-hidden">
         {/* Header */}
         <div className="flex items-center justify-between px-4 py-3 border-b border-echo-border bg-echo-surface">
           <div className="flex items-center gap-3">

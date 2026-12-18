@@ -20,7 +20,7 @@ export function ZLogo({ size = 32 }: { size?: number }) {
       <path d="M6 6 H18 L7 18 H18" stroke="white" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       <defs>
         <linearGradient id="zGrad" x1="0" y1="0" x2="24" y2="24">
-          <stop offset="0%" stopColor="#6D4AFF" />
+          <stop offset="0%" stopColor="#4F46E5" />
           <stop offset="100%" stopColor="#8B5CF6" />
         </linearGradient>
       </defs>

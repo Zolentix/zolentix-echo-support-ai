@@ -2,12 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-
 @layer base {
   * {
     scrollbar-width: thin;
-    scrollbar-color: #2A2A3C transparent;
+    scrollbar-color: #CBD5E1 transparent;
   }
   *::-webkit-scrollbar {
     width: 6px;
@@ -16,40 +14,40 @@
     background: transparent;
   }
   *::-webkit-scrollbar-thumb {
-    background: #2A2A3C;
+    background: #CBD5E1;
     border-radius: 3px;
   }
 }
 
 body {
-  font-family: 'Inter', system-ui, sans-serif;
-  background: #0A0A0F;
-  color: #EDEDF2;
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: linear-gradient(180deg, #F0F4FF 0%, #FAFAFF 50%, #fff 100%);
+  color: #0F172A;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 @layer components {
   .echo-gradient {
-    background: linear-gradient(135deg, #6D4AFF, #8B5CF6);
+    background: linear-gradient(135deg, #4F46E5, #8B5CF6);
   }
   .echo-gradient-text {
-    background: linear-gradient(135deg, #6D4AFF, #8B5CF6, #22D3EE);
+    background: linear-gradient(135deg, #4F46E5, #8B5CF6, #3B82F6);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
   .echo-card {
-    @apply bg-echo-surface border border-echo-border rounded-xl;
+    @apply bg-white border border-echo-border rounded-xl shadow-sm;
   }
   .echo-input {
-    @apply w-full bg-echo-surface border border-echo-border rounded-lg px-4 py-3 text-echo-text placeholder-echo-text-muted focus:outline-none focus:border-echo-primary focus:ring-1 focus:ring-echo-primary/30 transition-colors;
+    @apply w-full bg-white border border-echo-border rounded-lg px-4 py-3 text-echo-text placeholder-echo-text-muted focus:outline-none focus:border-echo-primary focus:ring-1 focus:ring-echo-primary/30 transition-colors;
   }
   .echo-btn-primary {
-    @apply px-4 py-2 rounded-lg font-medium text-white echo-gradient hover:opacity-90 transition-opacity disabled:opacity-50 disabled:cursor-not-allowed;
+    @apply px-4 py-2 rounded-lg font-medium text-white echo-gradient hover:opacity-90 transition-opacity disabled:opacity-50 disabled:cursor-not-allowed shadow-md shadow-indigo-500/20;
   }
   .echo-btn-secondary {
-    @apply px-4 py-2 rounded-lg font-medium text-echo-text-secondary bg-echo-surface border border-echo-border hover:bg-echo-surface-hover transition-colors;
+    @apply px-4 py-2 rounded-lg font-medium text-echo-text-secondary bg-white border border-echo-border hover:bg-echo-surface-hover transition-colors;
   }
   .echo-btn-ghost {
     @apply px-4 py-2 rounded-lg font-medium text-echo-text-secondary hover:text-echo-text hover:bg-echo-surface-hover transition-colors;
@@ -85,7 +83,7 @@ body {
 }
 
 .animate-shimmer {
-  background: linear-gradient(90deg, transparent, rgba(109,74,255,0.05), transparent);
+  background: linear-gradient(90deg, transparent, rgba(79,70,229,0.05), transparent);
   background-size: 200% 100%;
   animation: shimmer 2s infinite;
 }
